@@ -19,7 +19,7 @@ With an insatiable appetite for learning, I'm on a quest to absorb knowledge fro
   experience: [
     {
       company: "Absar Association",
-      role: "Chief Technology Officer (CTO)",
+      role: "Assistant Manager",
       location: "Saudi Arabia",
       date: "2026 - Present",
       description: "Architected and deployed a full-scale custom ecosystem (Financial Management, Admin Portal, Website) to replace a legacy third-party ERP, significantly reducing costs and streamlining operations. Engineered a robust accounting module and interactive KPI dashboards, driving the association's digital transformation and empowering data-driven decision-making.",
@@ -27,7 +27,7 @@ With an insatiable appetite for learning, I'm on a quest to absorb knowledge fro
     },
     {
       company: "China Oilfield Services Limited (COSL)",
-      role: "Software Developer",
+      role: "Intern",
       location: "Tianjin, China",
       date: "June 2025 - August 2025",
       description: "Developed a comprehensive conference room management system using Next.js and modern web technologies.",
@@ -35,7 +35,7 @@ With an insatiable appetite for learning, I'm on a quest to absorb knowledge fro
     },
     {
       company: "Energy Week 2",
-      role: "Leader of tech committee",
+      role: "Leader of Tech Committee",
       location: "Dhahran, SA",
       date: "August 2025 - September 2025",
       description: "Led the technical committee for Energy Week 2, managing a team to develop the event website, handle registrations, and ensure smooth IT operations throughout the event.",
@@ -46,7 +46,7 @@ With an insatiable appetite for learning, I'm on a quest to absorb knowledge fro
     {
       title: "Absar",
       description: "A full-scale custom ecosystem (Financial Management, Admin Portal, Website) built to replace Absar Association's legacy third-party ERP.",
-      details: "Architected and deployed as CTO to reduce costs and streamline operations, featuring a robust accounting module and interactive KPI dashboards that drive the association's digital transformation and data-driven decision-making.",
+      details: "Architected and deployed as Assistant Manager to reduce costs and streamline operations, featuring a robust accounting module and interactive KPI dashboards that drive the association's digital transformation and data-driven decision-making.",
       image: "/Projects/absar.png",
       link: "https://abser.org.sa",
       tech: ["Next.js", "TypeScript", "Firebase"]
